@@ -11,6 +11,8 @@
   --text-muted: #a5a9b5;
   --border-dark: rgba(247, 246, 240, 0.12);
   --border-light: rgba(8, 11, 26, 0.12);
+  --font-playfair: "Playfair Display";
+  --font-inter: "Inter";
 }
 
 @theme inline {
