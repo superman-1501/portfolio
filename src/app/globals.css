@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+:root {
+  --bg-navy-deep: #080b1a;
+  --bg-navy-mid: #10162b;
+  --bg-charcoal: #151515;
+  --bg-ivory: #f7f6f0;
+  --bg-pale-blue: #e8eef7;
+  --accent-blue: #4779e8;
+  --text-muted: #a5a9b5;
+  --border-dark: rgba(247, 246, 240, 0.12);
+  --border-light: rgba(8, 11, 26, 0.12);
+}
+
+@theme inline {
+  --color-navy-deep: var(--bg-navy-deep);
+  --color-navy-mid: var(--bg-navy-mid);
+  --color-charcoal: var(--bg-charcoal);
+  --color-ivory: var(--bg-ivory);
+  --color-pale-blue: var(--bg-pale-blue);
+  --color-accent-blue: var(--accent-blue);
+  --color-muted-grey: var(--text-muted);
+
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-navy-deep);
+  color: var(--bg-ivory);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bg-navy-deep);
+  color: var(--bg-ivory);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+::selection {
+  background-color: rgba(71, 121, 232, 0.35);
+  color: #f7f6f0;
+}
+
+/* Subtle architectural crosshair grid texture inspired by reference */
+.bg-editorial-grid {
+  background-image:
+    linear-gradient(to right, rgba(232, 238, 247, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(232, 238, 247, 0.035) 1px, transparent 1px);
+  background-size: 96px 96px;
+}
+
+/* Subtle radial atmosphere for the hero backdrop */
+.bg-hero-atmosphere {
+  background:
+    radial-gradient(ellipse 68% 58% at 62% 38%, rgba(71, 121, 232, 0.16) 0%, rgba(16, 22, 43, 0.45) 48%, transparent 78%),
+    radial-gradient(ellipse 46% 42% at 24% 24%, rgba(232, 238, 247, 0.06) 0%, transparent 70%),
+    linear-gradient(180deg, #080b1a 0%, #0a0f22 55%, #080b1a 100%);
+}
+
+/* Bottom gradient fade mask for editorial portrait integration */
+.portrait-mask-fade {
+  mask-image: linear-gradient(to top, transparent 0%, rgba(0, 0, 0, 0.85) 22%, #000000 44%);
+  -webkit-mask-image: linear-gradient(to top, transparent 0%, rgba(0, 0, 0, 0.85) 22%, #000000 44%);
+}
